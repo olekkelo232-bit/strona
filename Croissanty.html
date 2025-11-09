@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Poranna Rosa - Croissanty</title>
+  <style>
+    body {
+      background-color: #f589a1;
+      margin: 0;
+      font-family: Arial, sans-serif;
+      overflow-x: hidden;
+    }
+
+    #MENU {
+      background-color: crimson;
+      width: 100%;
+      color: rgb(127, 51, 104);
+      text-align: center;
+      padding: 10px 0;
+    }
+
+    #Logo img {
+      width: 200px;
+      max-width: 60vw;
+      height: auto;
+      border: none;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    td {
+      border: 1px solid black;
+      text-align: center;
+      padding: 10px;
+      width: calc(100% / 6);
+    }
+
+    td a {
+      text-decoration: none;
+      color: lime;
+      font-weight: bold;
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+
+    td a:hover {
+      background-color: #00cc66;
+      color: white;
+      transition: 0.3s;
+    }
+
+    .gallery {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      padding: 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .large {
+      flex: 1 1 60%;
+      border-radius: 10px;
+    }
+
+    .small {
+      flex: 1 1 35%;
+      border-radius: 10px;
+    }
+
+    img {
+      width: 100%;
+      height: auto;
+      border: 3px solid white;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+      border-radius: 10px;
+    }
+
+    .row:nth-child(even) {
+      flex-direction: row-reverse;
+    }
+
+    @media (max-width: 768px) {
+      #Logo img {
+        width: 150px;
+        max-width: 80vw;
+      }
+
+      .row {
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .large, .small {
+        flex: 1 1 100%;
+        width: 100%;
+      }
+
+      td {
+        font-size: 14px;
+        padding: 8px;
+      }
+
+      .gallery {
+        padding: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div id="MENU">
+    <div id="Logo">
+      <a href="index.html"><img src="logo.png" alt="Poranna Rosa"></a>
+    </div>
+    <table>
+      <tr>
+        <td><a href="Kawa.html">Kawa</a></td>
+        <td><a href="Herbata.html">Herbata</a></td>
+        <td><a href="Ciasta.html">Ciasta</a></td>
+        <td><a href="Croissanty.html">Croissanty</a></td>
+        <td><a href="Akcesoria.html">Akcesoria</a></td>
+        <td><a href="Onas.html">O nas</a></td>
+      </tr>
+    </table>
+  </div>
+
+  <div class="gallery">
+    <div class="row">
+      <div class="large"><img src="Cr1.png" alt="Croissant 1"></div>
+      <div class="small"><img src="Cr2.png" alt="Croissant 2"></div>
+    </div>
+    <div class="row">
+      <div class="large"><img src="Cr3.png" alt="Croissant 3"></div>
+      <div class="small"><img src="Cr4.png" alt="Croissant 4"></div>
+    </div>
+    <div class="row">
+      <div class="large"><img src="Cr5.png" alt="Croissant 5"></div>
+      <div class="small"><img src="Cr6.png" alt="Croissant 6"></div>
+    </div>
+  </div>
+</body>
+</html>
